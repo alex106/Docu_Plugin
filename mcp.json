@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "docu": {
+      "command": "/usr/bin/bash",
+      "args": [
+        "-c",
+        "exec python3 \"$HOME/.cursor/plugins/local/docu/server.py\""
+      ],
+      "env": {
+        "DOCU_PROJECT": "${DOCU_PROJECT}"
+      }
+    }
+  }
+}
